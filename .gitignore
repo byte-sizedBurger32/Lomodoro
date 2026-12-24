@@ -1,0 +1,11 @@
+# Build output
+*.exe
+*.o
+
+# Windows system sounds, not redistributed (see README)
+*.wav
+
+# Unused draft of the background
+LOMODORO.jpg
+
+.vscode/
