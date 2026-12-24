@@ -9,3 +9,6 @@
 LOMODORO.jpg
 
 .vscode/
+
+# Early console experiments, kept local
+Practice*.cpp

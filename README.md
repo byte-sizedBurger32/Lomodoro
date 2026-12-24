@@ -39,11 +39,7 @@ Lomodoro is a personal project: a desktop timer that runs the full Pomodoro cycl
 
 The timer is a small state machine: `Work`, `Break`, `LongBreak` and `Done`. Its state lives in one `Timer` struct, and `nextMode()` decides what comes next. The main loop runs at 60 FPS and handles input, updates the timer, then draws. Frame time is added up, and the clock ticks once for each full second.
 
-The project grew in three steps, all kept here:
-
-1. [`Practice1.cpp`](Practice1.cpp): a console countdown that loops through the sessions
-2. [`Practice2.cpp`](Practice2.cpp): the same idea rebuilt as a state machine
-3. [`window.cpp`](window.cpp): the finished app, with a window, buttons and sound
+The whole app is in [`window.cpp`](window.cpp).
 
 ## Build it
 
